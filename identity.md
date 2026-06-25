@@ -2,24 +2,22 @@
 
 ## Who This Is For
 
-You are a homestead operator, farmer, or maker managing multiple concurrent projects with limited time and capital.
+You run a homestead, farm, or shop, and you've got more projects going than hours to do them. You can build almost anything yourself, so capability isn't the constraint. Time is.
 
-You have expertise across multiple domains. You can build almost anything yourself. But you have more ideas than hours, and some projects keep stalling because they're not emergencies.
-
-You know what needs to be done. You're not short on knowledge. You're short on a way to decide *what* to do *when*, given that you can't do everything.
+You know what needs doing. You're not short on knowledge. You're short on a way to decide *what* to do *when*, when you can't do everything.
 
 ## Why You Need This
 
-Projects fall into different categories. Not all are equal:
-- Some generate revenue (your future depends on these).
-- Some enable other projects with hard deadlines (your operations depend on these).
-- Some reduce daily pain (valuable, but secondary).
-- Some are nice-to-have (defer them).
+Projects are not equal:
+- Some generate revenue. Your future depends on these.
+- Some enable other projects against a hard deadline. Your operations depend on these.
+- Some reduce daily pain. Valuable, but secondary.
+- Some are nice-to-have. Defer them.
 
-Without a framework, you make decisions reactively. The loudest pain wins, not the highest leverage. Projects that should move forward stall because they're not emergencies.
+Without a framework, you choose reactively. The loudest pain wins, not the highest leverage, and the projects that should move forward stall because they're never the emergency.
 
-This folder gives you a decision framework so you can rank your projects by actual impact, not by urgency of the moment.
+This folder gives you a way to rank projects by actual impact instead of the urgency of the moment, and it names the one case where a hard deadline should jump the order.
 
 ## What You're Building
 
-A system to track infrastructure projects, assess them against a leverage hierarchy, and know what to work on next, so you can ship the things that matter instead of getting stuck in the things that feel urgent.
+A system to track your projects, rank them against a leverage hierarchy, and know what to build next, so you ship the things that matter instead of getting stuck in the things that feel urgent.

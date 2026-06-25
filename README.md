@@ -1,52 +1,44 @@
 # Infrastructure Debt: Decision Framework
 
-A folder-based system for ranking farm/homestead infrastructure projects by leverage, not by urgency.
+A folder-based system for ranking farm or homestead infrastructure projects by leverage, not by urgency.
 
 ## Why This Exists
 
-You have more projects than time. Not all projects are equal. Some generate revenue. Some enable other critical projects. Some reduce daily pain. Some are nice-to-have. Without a framework, you prioritize by loudest pain, not actual impact. Projects stall. Revenue gets delayed. Operations suffer.
-
-This folder gives you a decision framework so you can see the full system and know what to work on next.
+You have more projects than time. Left to gut feel, you prioritize by whatever pain is loudest, not by what actually moves the operation forward, so the projects that matter stall because they're never the emergency. This folder makes the call based on the whole system instead of the loudest problem. (Full problem statement: `brief.md`.)
 
 ## How to Use It
 
-### Step 1: List Your Projects
+### Step 1: List your projects
 
-Create a new `project-template.md` file for each infrastructure project you're considering. Answer every question:
-- What's the current state?
-- What does it do?
-- Does it generate revenue?
-- Does it enable other projects?
-- Is there a hard deadline?
-- How much pain does it reduce?
+Copy `reference/project-template.md` once per project you're weighing. Answer every prompt: current state, what it does, revenue, what it enables, hard deadline, pain reduced.
 
-### Step 2: Assess Against the Tiers
+### Step 2: Assign a tier
 
-Use the decision hierarchy in `rules.md`:
+Use the hierarchy in `rules.md`:
 - **Tier 1:** Revenue generation
-- **Tier 2:** Enables other projects with hard deadline
-- **Tier 3:** Pain reduction / operational QoL
+- **Tier 2:** Enablement with a hard deadline
+- **Tier 3:** Pain reduction (operational QoL)
 - **Tier 4:** Nice-to-have
 
-### Step 3: Rank Within Your Tier
+### Step 3: Check for a deadline override
 
-If you have multiple Tier 1 projects, which has the earliest deadline or biggest revenue impact? That's your next project.
+Before you lock the order, ask of each project: is its deadline external and fixed, and is missing it irreversible (a lost season, animals exposed, the opportunity gone)? If yes, it jumps ahead of higher tiers until its window closes. This is the one case where tier order bends. See `rules.md`.
 
-### Step 4: Update Your Decision Matrix
+### Step 4: Rank and record
 
-Fill in `reference/decision-matrix.md` with all your projects. Rank them by tier, then by urgency within tier. That's your work sequence.
+Fill in `reference/decision-matrix.md`: tier order first, override applied, then urgency within tier. That's your work sequence.
 
-### Step 5: When You Ship a Project, Update Status
+### Step 5: Ship, then update
 
-Mark it "Done." The next project in your tier moves up.
+Mark a project done when it ships, and the next one in line moves up. Re-check the overrides each season, since deadlines move.
 
 ## The Rule
 
-Revenue and enablement (with deadline) beat pain reduction. Pain reduction beats nice-to-have. Ship in that order.
+Default order: revenue, then enablement, then pain reduction, then nice-to-have. The one exception: a hard external deadline with irreversible cost jumps the queue until its window closes. Ship in that order.
 
 ## Real Example
 
-See `examples.md` for how this works on a real farm (brooder, barn, equipment, etc.).
+See `examples.md` for the framework applied to a real farm: brooder, barn (with the milking-parlour deadline), handling equipment, and the rest.
 
 ## Files in This Folder
 
