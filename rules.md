@@ -51,8 +51,23 @@ For each project, ask:
 3. **Does it reduce daily pain/friction?** (Tier 3)
 4. **Is it nice-to-have?** (Tier 4)
 
-Rank by tier, then by urgency within tier.
+Rank by tier, then apply the Deadline Override below.
+
+## The Deadline Override
+
+Tiers set the *default* order. One thing overrides them: a hard deadline whose cost of missing it is irreversible.
+
+Most projects have a **duration** — how long they take, which you control. A few have a **deadline** — a fixed external date you do not. Do not confuse them. "Six months from chick to laying hen" is a duration: you can start it next month and still finish. "Weather-tight before winter" is a deadline: miss the buildable season and you lose a full year, not a few weeks.
+
+Promote a project above its tier when **both** are true:
+
+1. **The deadline is external and fixed.** Winter, breeding season, a permit window, a buyer's date — not a date you set for yourself.
+2. **Missing it is irreversible.** You lose the whole season, animals are exposed, or the opportunity is gone — not just delayed.
+
+When both hold, that project jumps to the front **until its window closes**, then it drops back to its normal tier. A Tier 2 barn with a closing winter window outranks a Tier 1 brooder whose only clock is a duration you control — but only until the barn is weather-tight. After that, revenue leads again.
+
+One check before you force a choice: **do the two projects even compete for the same resource?** If the barn needs the dry season and your father's time, and the brooder needs shop hours, they can run in parallel. The override only forces a trade-off when both projects need the *same* scarce thing at the *same* time.
 
 ## The Rule
 
-You are one person with finite time. Revenue and enablement (with deadline) beat pain reduction. Pain reduction beats nice-to-have. Ship in that order.
+You are one person with finite time. Default order: revenue, then enablement, then pain reduction, then nice-to-have. The one exception: a hard external deadline with irreversible cost jumps the queue until its window closes. Ship in that order.
