@@ -50,9 +50,9 @@ See `examples.md` for how this works on a real farm (brooder, barn, equipment, e
 
 ## Files in This Folder
 
-- **brief.md** — The problem this solves.
-- **identity.md** — Who this is for and why.
-- **rules.md** — The decision framework (Tier 1-4).
-- **examples.md** — Real projects ranked by the framework.
-- **reference/project-template.md** — Template for assessing a new project.
-- **reference/decision-matrix.md** — Spreadsheet-style ranking tool.
+- **brief.md**: The problem this solves.
+- **identity.md**: Who this is for and why.
+- **rules.md**: The decision framework (Tier 1-4).
+- **examples.md**: Real projects ranked by the framework.
+- **reference/project-template.md**: Template for assessing a new project.
+- **reference/decision-matrix.md**: Spreadsheet-style ranking tool.

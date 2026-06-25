@@ -22,4 +22,4 @@ This folder gives you a decision framework so you can rank your projects by actu
 
 ## What You're Building
 
-A system to track infrastructure projects, assess them against a leverage hierarchy, and know what to work on next — so you can ship the things that matter instead of getting stuck in the things that feel urgent.
+A system to track infrastructure projects, assess them against a leverage hierarchy, and know what to work on next, so you can ship the things that matter instead of getting stuck in the things that feel urgent.

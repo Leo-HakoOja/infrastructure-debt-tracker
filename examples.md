@@ -25,10 +25,10 @@
 ### Main Barn
 
 - **Current state:** Started June 2025. Stalled. Needs design decisions, materials sourcing, and time commitment from you + dad.
-- **What it does:** Winter shelter for equipment, animals, operations. **Houses the milking parlour** — so it also gates a dairy revenue stream. Hard deadline: winter (Nov/Dec).
+- **What it does:** Winter shelter for equipment, animals, operations. **Houses the milking parlour**, so it also gates a dairy revenue stream. Hard deadline: winter (Nov/Dec).
 - **Timeline:** 3-4 months if you lock the next step.
 - **Blocker:** Design locked? Materials sourced? Dad's availability? Your decision to commit time.
-- **Tier:** 2 (enablement) by what it *is* — a structure. **Current work order: #1 — Deadline Override active.** Winter is external and fixed, and missing the buildable season is irreversible on two fronts: animals exposed for the year, and the milking parlour doesn't open, which blocks dairy revenue. That promotes it above the brooder *until it's weather-tight*, then it drops back to Tier 2. This is the project to restart now.
+- **Tier:** 2 (enablement) by what it *is*, a structure. **Current work order: #1 (Deadline Override active).** Winter is external and fixed, and missing the buildable season is irreversible on two fronts: animals exposed for the year, and the milking parlour doesn't open, which blocks dairy revenue. That promotes it above the brooder *until it's weather-tight*, then it drops back to Tier 2. This is the project to restart now.
 
 ### Sheep Barn
 
@@ -85,13 +85,13 @@
 
 ---
 
-## Your Ranking (Right Now — June, Deadline Override applied)
+## Your Ranking (June, with the Deadline Override applied)
 
-The barn and the brooder don't fully compete: the barn needs the dry-season build window and Dad's time; the brooder is shop work. So this isn't strictly "do one, defer the other" — it's *which one owns the window that's closing*.
+The barn and the brooder don't fully compete: the barn needs the dry-season build window and Dad's time; the brooder is shop work. So this isn't strictly "do one, defer the other." It's about *which one owns the window that's closing*.
 
-1. **Main Barn** — Tier 2, but override active. Winter is a hard external deadline; missing it loses the year *and* keeps the milking parlour shut, blocking dairy revenue. Restart this now; it holds #1 until weather-tight.
-2. **Brooder** — Tier 1 revenue. Runs in parallel on shop time — it doesn't compete with the barn for hours — and its 6-month clock is a duration you control. Reclaims #1 the moment the barn window closes.
-3. **Livestock Handling Equipment** — Tier 3 pain reduction. When Tier 1/2 are moving.
-4. **Everything else** — Defer.
+1. **Main Barn**: Tier 2, but override active. Winter is a hard external deadline; missing it loses the year *and* keeps the milking parlour shut, blocking dairy revenue. Restart this now; it holds #1 until weather-tight.
+2. **Brooder**: Tier 1 revenue. Runs in parallel on shop time (it doesn't compete with the barn for hours), and its 6-month clock is a duration you control. Reclaims #1 the moment the barn window closes.
+3. **Livestock Handling Equipment**: Tier 3 pain reduction. When Tier 1/2 are moving.
+4. **Everything else**: Defer.
 
-*Why the override fires here: the barn's deadline is external and fixed (winter), its cost of slipping is irreversible (a lost year plus blocked dairy revenue), and it doesn't compete with the brooder for time — so both move at once, with the barn owning the closing window.*
+*Why the override fires here: the barn's deadline is external and fixed (winter), its cost of slipping is irreversible (a lost year plus blocked dairy revenue), and it doesn't compete with the brooder for time, so both move at once, with the barn owning the closing window.*
